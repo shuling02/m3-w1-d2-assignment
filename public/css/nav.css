@@ -1,0 +1,36 @@
+/* Nest Nav */
+header {
+  background-color: rgb(218, 170, 14);
+  height: 75px;
+}
+header nav {
+  padding: 0 30px;
+  box-sizing: border-box;
+  position: relative;
+  top: 12px;
+}
+header nav ul {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+header nav ul li {
+  color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  margin-right: 8px;
+}
+header nav ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+header nav ul li.register-link {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/*# sourceMappingURL=nav.css.map */

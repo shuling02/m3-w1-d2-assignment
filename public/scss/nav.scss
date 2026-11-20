@@ -1,0 +1,42 @@
+/* Nest Nav */
+
+@import 'colors';
+
+header {
+    background-color: $gold;
+    height: 75px;
+
+    nav {
+        padding: 0 30px;
+        box-sizing: border-box;
+        position: relative;
+        top: 12px;
+
+        ul {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            box-sizing: border-box;
+
+            li {
+                color: $white;
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 12px;
+                margin-right: 8px;
+
+                a {
+                    color: $white;
+                    text-decoration: none;
+                }
+
+                &.register-link {
+                    margin-left: auto;
+                    margin-right: 0;
+                }
+            }
+        }
+    }
+}
