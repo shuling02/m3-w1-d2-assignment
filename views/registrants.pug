@@ -6,10 +6,14 @@ block content
         table.listing-table
             tr 
                 th Name 
-                th Email 
+                th Email
+                th Username
+                th Password
             each registration in registrations 
                 tr 
                     td= registration.name
-                    td= registration.email 
+                    td= registration.email
+                    td= registration.username
+                    td= registration.password
     else    
-        p No registrations yet 
+        p No registrations yet
